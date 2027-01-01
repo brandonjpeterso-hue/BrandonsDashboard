@@ -1,297 +1,304 @@
 {
   "status": "ok",
   "updated": "2027-01-01",
-  "note": "Monthly snapshot. Not a live feed.",
+  "note": "Monthly snapshot from Google News RSS. Not a live feed.",
   "sections": {
     "endo": [
       {
-        "title": "Global genetic study reveals endometriosis pathways",
-        "link": "https://www.pennmedicine.org/news/global-genetic-study-reveals-endometriosis-pathways",
-        "description": "Multi-ancestry analysis of over 1 million women identifies 58 genomic regions (including 27 new) and 314 genes linked to endometriosis, highlighting immune, inflammation, and hormone pathways.",
-        "pubDate": "2026-11-24",
-        "author": "Penn Medicine"
+        "title": "Collaborative Would Standardize Quality Endometriosis Care - Cleveland Clinic",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXVyNjlNSFJvaUZleDVWTTFRTlI0dF9aSmVjTWZ6SE5tc2pVWEt1MDF0ZDA3SVd1U2NpSmROeElSTnQ4QlBJSEhGQVhMTXU3NjF1cXFnZU5lOU9GU0o2bEtHSXg0SWt0UG93Y1lMM2EwUHYzSzdLSUpsTmZ4WFdsdEJxVV8wLWhIS3RMcXpaMVdrLVRBYndFTzdrVWM?oc=5",
+        "description": "Collaborative Would Standardize Quality Endometriosis Care  Cleveland Clinic",
+        "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
+        "author": "Cleveland Clinic"
       },
       {
-        "title": "New Target Emerges for Non-Hormonal Endometriosis Treatment",
-        "link": "https://www.technologynetworks.com/drug-discovery/news/non-hormonal-endometriosis-treatment-target-identified-in-new-study-418762",
-        "description": "Researchers found that blocking TREM2 on macrophages restored immune cell activity and reduced endometriosis lesions in mouse models, offering a potential non-hormonal treatment path.",
-        "pubDate": "2026-12-02",
-        "author": "Technology Networks"
+        "title": "Surgery Versus Medical Treatment for Deep Infiltrating Endometriosis: A Systematic Review of Pain, Quality of Life, Fertility, Recurrence, and Treatment-Related Complications - Cureus",
+        "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSEFUZkI3RlFINVU4RVhkOU1iLV9KUlVwNnRXbGlUU0JrVDVnMS05OGhOVmJpbGppRHA1eWM0cjM1VC1aR0lhV0xURTM4SDVPd1R3Um9mYmN0WjFpazdIOVpxZGhMYVVfU2NsVy1BRGROdnBtdXVNT1NvMG82VTEybUNzZzIwX0hZSkFKNFpWaWVsNVRTSThlTWNuei1IU01DQzZXUmZfRXpPRlFCMjZzU3VnNkVlenFHWnltbndqTFJFX1lXY0F1MDdzMTBPODdEeEFJcjNTU1F5ZkFnTU45Q1lsMEFJZ3laWmJ5U1ZsWHJFajVHd25tMWw5T08td19tdG5XMFA4WTJhSWRPcUNqeHVKTHJidFd3c3huYzBmRTg3N25jVkF4Z3J0WHRYNU1MZ3c?oc=5",
+        "description": "Surgery Versus Medical Treatment for Deep Infiltrating Endometriosis: A Systematic Review of Pain, Quality of Life, Fertility, Recurrence, and Treatment-Related Complications  Cureus",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "author": "Cureus"
       },
       {
-        "title": "The ‘missed disease’ that affects 190 million: endometriosis drug shows early promise",
-        "link": "https://www.nature.com/articles/d41586-026-03042-x",
-        "description": "A targeted nanotherapy adapting niclosamide shrank lesions and reduced pain sensitivity in mouse models by focusing on disease-driving macrophages.",
-        "pubDate": "2026-10-01",
-        "author": "Nature"
+        "title": "A First-of-Its-Kind Surgery, and the Endometriosis Patient Whose Ovary It Revived - Endometriosis Foundation of America",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdTlwcFlhUTVUQTVBSGsyRE9OZGR1TmNXaWVqMzZUWk9QYWFpTUFjczY0bE1fREw2SzdIWmlZS0s2dkdhT3A4TDBqbTVVMDRidjR0blczU1dmOFNWaFdvYkhPdWt5ZFZEdW15ZWJrRmxjUkQzTzgyUktlbWlKLUdnbm5JZ0ZDSGJVZmg4Z3M0VU5yZVZWanVDekFhSE9CakVqS3ZrajM4d2p6dw?oc=5",
+        "description": "A First-of-Its-Kind Surgery, and the Endometriosis Patient Whose Ovary It Revived  Endometriosis Foundation of America",
+        "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
+        "author": "Endometriosis Foundation of America"
       },
       {
-        "title": "2026 endometriosis highlights: Top 10 most-read stories",
-        "link": "https://www.contemporaryobgyn.net/view/2026-endometriosis-highlights-top-10-most-read-stories",
-        "description": "Year-in-review covers average 10-11 year diagnostic delays, AI for ultrasound diagnosis, FDA IND clearance for ENDO-205 nonhormonal peptide, and other advances.",
-        "pubDate": "2026-12-24",
+        "title": "Will new endometriosis guidance put an end to treatment delays? - Baylor College of Medicine Blog Network -",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREtSQzJ2VjByQmV2d0xQM0VWTzNUMDJfTG9SM3NJTDNvRmVKVG5VbDFwWEs0ZXdKb21zSjFkeklpcG5US014eEh0eDhaektKeDh5R2pNbnQxaEdWRnd4SUg5Y0tWQmZtdFlaZ2xMT3k2bXVZSnFtX0loRExxcWlxZlp4VHRpUC1zUWtkR2hzdzIxa0VXeEtSREFkZDI?oc=5",
+        "description": "Will new endometriosis guidance put an end to treatment delays?  Baylor College of Medicine Blog Network -",
+        "pubDate": "Mon, 23 Mar 2026 07:00:00 GMT",
+        "author": "Baylor College of Medicine Blog Network -"
+      },
+      {
+        "title": "Lotus Endometriosis Institute Announces Integrative Endometriosis Surgery Care - USA Today",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1R3eGtXTk5LRWdIN2Q4ZTJRZ3Y5dGVZeXRJOU5xUUEyOTAwQTRDbjFzSl9Dd0Nlb2xNTzVkS3dvNTlnSGQtSHozbWlwTWlNTHh1LUN2RDlZMWpGM2E0ZV8wX0FGbURYdThVYVJBNGNjcDFmalU3TE5FYzBVS19YNUUyUWI3R3Q4amtORVZyeFBjZXhVd1hXeVhGcGdGMFlnQ3gzTFpGUEIzcGNsZXF2LURuRWk2VHFjVXZrOVE0SFQxTkoyWDZEbVVB?oc=5",
+        "description": "Lotus Endometriosis Institute Announces Integrative Endometriosis Surgery Care  USA Today",
+        "pubDate": "Tue, 08 Sep 2026 07:00:00 GMT",
+        "author": "USA Today"
+      },
+      {
+        "title": "Lora Liu, MD, on closing the gaps in endometriosis care - Contemporary OB/GYN",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlR4bGVpYk5ndUtzRGdQUU95NUx3bzdZR0VxbER5SHUzMWs0bTlubFV6ekkzTy1OSHdNemxicW9YcTc4SF82d1RtWWNEcUdHTnFGSzQ4Umk2ZlZCM1hYaU9sZ05GMGlYUFJZUURSUGlUZEtmQjNTV2NxeEl6dTFEaFpCbTc5cTMza0w3UVQ5eExGdk1CTnhn?oc=5",
+        "description": "Lora Liu, MD, on closing the gaps in endometriosis care  Contemporary OB/GYN",
+        "pubDate": "Wed, 08 Apr 2026 07:00:00 GMT",
         "author": "Contemporary OB/GYN"
       },
       {
-        "title": "A Year of Progress in Science, Diagnosis, and Access to Care for Endometriosis",
-        "link": "https://swhr.org/a-year-of-progress-in-science-diagnosis-and-access-to-care-for-endometriosis/",
-        "description": "Summary of 2026 advances including ACOG clinical guidance allowing treatment without surgical confirmation, CARE Act proposals, and RADx diagnostic challenge winners.",
-        "pubDate": "2026-12-02",
-        "author": "Society for Women's Health Research"
+        "title": "Cedars-Sinai Highlights Advances in Minimally Invasive Gynecologic Surgery | Newswise - Newswise",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYm5nUEZNc2VkOGJGRTBVRnJSVTYzbmtodXpFYkY2NzNsVVZmZzA4Sk1xN2N2cXNabVpxNnJyd2pJX2RqWWJmYmlyZXJ2MlhzTEhkQTNfa0llRzZ3SDdVaXI1Qjk0TlJab2k5eEVuOWcwR0xxdE1Ma1kxbmJEWTduZUh6UERINERCTUlWZHNHMDdhZ3NnS1MyT09XNzJaZE03QmE2OUt5SWpDM0Q40gGsAUFVX3lxTE1ibmdQRk1zZWQ4YkZFMFVGclJVNjNua2h1ekViRjY3M2xVVmZnMDhKTXE3Y3Zxc1ptWnE2cnJ3aklfZGpZYmZiaXJlcnYyWHNMSGRBM19rSWVHNndIN1VpcjVCOTROUlpvaTl4RW45ZzBHTHF0TUxrWTFuYkRZN25lSHpQREg0REJNSVZkc0cwN2Fnc2dLUzJPT1c3MlpkTTdCYTY5S3lJakMzRDg?oc=5",
+        "description": "Cedars-Sinai Highlights Advances in Minimally Invasive Gynecologic Surgery | Newswise  Newswise",
+        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+        "author": "Newswise"
       },
       {
-        "title": "Endometriosis: What the Recent ACOG Guidelines Got Right — and What They Got Wrong",
-        "link": "https://opmed.doximity.com/articles/endometriosis-what-the-recent-acog-guidelines-got-right-and-what-they-got-wrong",
-        "description": "Commentary on ACOG's 2026 shift toward symptom-based clinical diagnosis and ultrasound as first-line imaging to reduce diagnostic delays.",
-        "pubDate": "2026-12-07",
-        "author": "Doximity Op-Med"
-      },
-      {
-        "title": "Review examines pain mechanisms and offers a framework for personalized treatment of endometriosis",
-        "link": "https://healthmedicinet.com/pain-mechanisms-framework-personalized-treatment/",
-        "description": "Review proposes neuroimmune-endocrine-fibrosis framework explaining why endometriosis pain can persist independently of lesion size or after treatment.",
-        "pubDate": "2026-12-22",
-        "author": "Healthmedicinet"
-      },
-      {
-        "title": "WSU team develops potential treatment for endometriosis",
-        "link": "https://news.wsu.edu/press-release/2026/09/21/wsu-team-develops-potential-treatment-for-endometriosis/",
-        "description": "Washington State University researchers engineered a dendrimer-delivered niclosamide that reduced lesions and pain after a single dose in mouse models.",
-        "pubDate": "2026-09-21",
-        "author": "Washington State University"
+        "title": "Rethinking endometriosis recurrence: from clinical challenge to biological opportunity - Nature",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91X1Z5bFVFUXQ5QUhlQnh0Z191cGNDUkE4RVB1aXRScVJmNUh5ZXhURUxEVGVocjVtMGdOVmVSSXpmWVFmTjN5OXpfOVNBeDBxRF90cDJoOTFONng1Z0Zv?oc=5",
+        "description": "Rethinking endometriosis recurrence: from clinical challenge to biological opportunity  Nature",
+        "pubDate": "Wed, 14 Jan 2026 08:00:00 GMT",
+        "author": "Nature"
       }
     ],
     "womens": [
       {
-        "title": "‘I waited 13 years for a diagnosis’: Endometriosis drives 10,000 women to A&E in nine months",
-        "link": "https://inews.co.uk/news/endometriosis-waiting-list-pain-5003655",
-        "description": "NHS data shows endometriosis led over 10,000 women to A&E in nine months amid rising gynaecology waiting lists and long diagnostic delays.",
-        "pubDate": "2026-12-27",
-        "author": "The i Paper"
+        "title": "OPINION: It's time to stop dismissing women's pelvic pain - The Atlanta Journal-Constitution",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObnEzSVVYU2ZNVkdCSFdURUQ5WFNoZ3JLc1NXV1Fsb1hYbUJHQWlZbEczamtKWWdQdlNBYzhWeDRuMTI3bHlVVmNlUmcwVWVaQ3BmUVNUZFRHckE3cTIzN09rMGJpdHhYSFZrRml2TWUzaThXc2V4SUpnNnI2bWw5NmFmUUJ3WkpGU1UxalVtMzFLRjg1bjB5dTNuOXFTd0Vk?oc=5",
+        "description": "OPINION: It's time to stop dismissing women's pelvic pain  The Atlanta Journal-Constitution",
+        "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "author": "The Atlanta Journal-Constitution"
       },
       {
-        "title": "Endometriosis bills aim to give patients relief",
-        "link": "https://spectrumlocalnews.com/tx/austin/news/2026/12/21/endometriosis-bills-aim-to-give-patients-relief",
-        "description": "Texas lawmakers have pre-filed bills for the 2027 session aiming to improve education, create a task force, and expand awareness of endometriosis affecting over 600,000 women in the state.",
-        "pubDate": "2026-12-21",
-        "author": "Spectrum News"
+        "title": "Women’s Pain Is Being Ignored. The Cost Is Everyone’s Problem | Opinion - Newsweek",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTGhacTl0ZzRfMWd3eHRuUm1wMXdkWkFka2xmUkhSQ0doLVRpUU5zRTVzeFNNQWFaWEdFTm4wRlZuV3hMZHI4MEpHZ0h3dXAyUGRIdEVNUzUtMy16eUt2RTFBNHJ3UE96eVdQN3hGZG95eGFUM3lqOGRCOTVsUTU3SkJsRGUyY19Rd0g4?oc=5",
+        "description": "Women’s Pain Is Being Ignored. The Cost Is Everyone’s Problem | Opinion  Newsweek",
+        "pubDate": "Thu, 05 Nov 2026 08:00:00 GMT",
+        "author": "Newsweek"
       },
       {
-        "title": "Endometriosis study reveals 27 new genetic risk factors",
-        "link": "https://www.madeformums.com/news/health-news/endometriosis-genetic-risk-study/",
-        "description": "Accessible summary of the large Nature Genetics study identifying new genetic links to endometriosis risk, symptoms, and overlaps with anxiety and other conditions.",
-        "pubDate": "2026-12-27",
-        "author": "MadeForMums"
+        "title": "Diagnosis and Treatment of Refractory Pelvic Pain - Cleveland Clinic",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRklDeENzTXlzZFQzUVhmWFdsZG4zeVlLQUlWdHZROUdnc2JySG1RdmZ4LVFHLVlQQS01ZFdmdlVEY2dWYzBhRWl0b0RqX0hLMHNnR2dfVXR0X1Q5NnU0Uk5jUEh6WlpsamkyWDY3ajNQc0Z6OTllOXhXTUtaTzA4YjlCUy1ZT0lwVElOcG9Jb3o?oc=5",
+        "description": "Diagnosis and Treatment of Refractory Pelvic Pain  Cleveland Clinic",
+        "pubDate": "Mon, 16 Jan 2023 08:00:00 GMT",
+        "author": "Cleveland Clinic"
       },
       {
-        "title": "A Year of Progress in Science, Diagnosis, and Access to Care for Endometriosis",
-        "link": "https://swhr.org/a-year-of-progress-in-science-diagnosis-and-access-to-care-for-endometriosis/",
-        "description": "Highlights policy and clinical shifts improving access, including ACOG guidance that treatment need not wait for surgical confirmation.",
-        "pubDate": "2026-12-02",
-        "author": "Society for Women's Health Research"
+        "title": "Normalizing Women’s Pain: A Critical Analysis of Analgesia Inequities in Gynecologic Procedures - Pharmacy Times",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTG80bjdMVDBRWGVyYlI5akxiTTI5UjJjNDZJbHhzNjNJMmFMcG5zN2hIbGV4V2loem9DSEpkdkItVDluS2RYakx1a2xubl9oTzhjQV84c0VpeldISzdvNXgzSGZhcC1xamJnWTdONmJCYWVhTDUyellNTUJMYThRbldGaE1QNmJHWEZSN2ItVzNBcHl5bVRydDIwQUZpOHJfQ3dEZm1IVjJTRjBqMUtJXy0zSUV1NEN1allSbXFIbmEzVkQtVzBJTA?oc=5",
+        "description": "Normalizing Women’s Pain: A Critical Analysis of Analgesia Inequities in Gynecologic Procedures  Pharmacy Times",
+        "pubDate": "Tue, 10 Feb 2026 08:00:00 GMT",
+        "author": "Pharmacy Times"
       },
       {
-        "title": "North Yorkshire woman says endometriosis has cost her key moments",
-        "link": "https://www.bbc.co.uk/news/articles/ckjwjeq8nzngo",
-        "description": "Emily Keal describes how severe endometriosis forced her to miss weddings and seek private surgery abroad after long NHS waits.",
-        "pubDate": "2026-12-30",
-        "author": "BBC News"
+        "title": "Wearable AI Forecasts Prolonged Sitting in Women With Chronic Pelvic Pain - Mount Sinai",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaFU2M0lPSG16d1Q5R3Q0cVNrWTU1N1pPeGpLUmhPTjlGX1ZpalNyOVppdlhEaHozTzF6MUtiUUFwZTZERHdTMFZLZW5YczdnenNfSGdvcDJRU1B6dlhLZmFOODJyelYtSHN4ZWVrNnVuTHp3MWtMRnZNejZDdnlISnFQZE42c0VtV0kzX1B6TUJTZFUtbkJUTEpCbVA2cy1hdTl2elNjRlVuU0h2Z2U0ejlRYVo2Y3oxWFhiMw?oc=5",
+        "description": "Wearable AI Forecasts Prolonged Sitting in Women With Chronic Pelvic Pain  Mount Sinai",
+        "pubDate": "Wed, 30 Sep 2026 14:34:25 GMT",
+        "author": "Mount Sinai"
       },
       {
-        "title": "How does endometriosis affect fertility?",
-        "link": "https://medicalxpress.com/news/2026-12-endometriosis-affect-fertility.html",
-        "description": "Explains mechanisms by which endometriosis can impair fertility via inflammation, adhesions, and effects on egg quality, while noting many conceive without intervention.",
-        "pubDate": "2026-12-17",
-        "author": "Medical Xpress"
+        "title": "NYC Health + Hospitals Establishes Program to Expand Comprehensive and Collaborative Care for Women Suffering from Endometriosis and Chronic Pelvic Pain - NYC Health + Hospitals",
+        "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZzZkaGxoTzc4VWptblJCblJObDdKeVRLeGQwVGZMRy1jQmtpSnFyOXFNdExPQ29qdGxiTk1SUGo3ZWJ6TUJ5T3NmVnRUQ0JUTnhlbFlzTmVvVVRWMDQtaC1YSk5hOGdLNW1tTHdpMXRmMU9KdVl0MkJYa0ZrTDRCd0RXQmUtT2RNbW9BSmRiMTdScm1kMm1MZ3NGM2YtSXN4NnltdTdMS0sxVDhaNENWeURpSVJmS3RybjN2cThzWEQzRGtsMVpLcE5scFBVcV9Dd0RSWmJrMWlHWG45dzlqOXVkS050bnE3bzJLamtjTkNSZzZWSlc2bkQ0TGN1aUZISnRMbk05ZGxpc1Q2ZGphZ3ZtZUMyX3N4cjFJTEJkY3ppbW5UWmo3VzVB?oc=5",
+        "description": "NYC Health + Hospitals Establishes Program to Expand Comprehensive and Collaborative Care for Women Suffering from Endometriosis and Chronic Pelvic Pain  NYC Health + Hospitals",
+        "pubDate": "Tue, 13 Jan 2026 08:00:00 GMT",
+        "author": "NYC Health + Hospitals"
       },
       {
-        "title": "Is Egg Freezing Worthwhile for All Women With Endometriosis?",
-        "link": "https://www.medscape.com/viewarticle/egg-freezing-worthwhile-all-women-endometriosis-2026a10011p5",
-        "description": "Discussion of when oocyte cryopreservation may or may not be beneficial for women with endometriosis based on age, ovarian reserve, and plans.",
-        "pubDate": "2026-10-08",
-        "author": "Medscape"
+        "title": "Mayo Clinic investigates persistent pelvic pain following endometriosis surgery - Mayo Clinic",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM3hyNEg3NkxQLWlMT1FvRFZnbDZKdTJsUnVWYm9CQkhfNHN2QnpPaG9IdUUtS3RLb3NfT1pWSTVKX19WVHpTVDFEaGdoTVJLSUVyN2JzNEFVSFVhS0lOZWdZeURxZHAtMFVmVmlrWlJFSGdQUEdkMWdaSzVFNGpxYlF4VG1DTHVhcVVjSVRxUUVUVlBqdTZIQnd6a3doYWplLXlDdzVxbU13LWNsUWM3bUFQQ2d1MW1oLXFtY0luT2dNcGh3WDZWT2xQY1dhd0txenMtQnNrSE5nOGlpd3pNQmpCTjRlVkFBUGExM3B2aGNxczc2Z3owSmUzR20?oc=5",
+        "description": "Mayo Clinic investigates persistent pelvic pain following endometriosis surgery  Mayo Clinic",
+        "pubDate": "Tue, 09 Jan 2024 08:00:00 GMT",
+        "author": "Mayo Clinic"
       },
       {
-        "title": "Endometriosis and Premature Ovarian Insufficiency",
-        "link": "https://www.endonews.com/incidence-and-factors-associated-with-premature-ovarian-insufficiency-a-population-based-cohort-study-macintyre-jn-pudwell-j-shellenberger-j-velez-mp-hum-reprod-2026-sep-1-41-9-1612-1621-nbsp",
-        "description": "Large Canadian cohort study finds endometriosis strongly associated with higher incidence of premature ovarian insufficiency.",
-        "pubDate": "2026-11-13",
-        "author": "EndoNews"
+        "title": "Pelvic Pain in Women: Why Effective Treatment Can Be Elusive - Cedars-Sinai",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNlhSbjFTZy1CSW5mWnJyRm4xWHcxU0JYbTJYbjBKZzVSZzRoWDJhdV94TXZYZ0dlNVRuZDBxZmg3R1VOTzVBUkFHYVlPUVVwTFI3M1ZFVHkxT2hPUXo0SEc1T256bFdKYW5FU0lleWhmd1MwSjZ1NlowRlVxdDBEMUR4dTlENWFiZngtN1NNd3FNRktMMExRWXRMRVpIUHVwWmhiZ3NBYUREYlYwbVZMZjVzSWVxa0VRTDUtNWJ4Nno?oc=5",
+        "description": "Pelvic Pain in Women: Why Effective Treatment Can Be Elusive  Cedars-Sinai",
+        "pubDate": "Fri, 01 May 2026 07:00:00 GMT",
+        "author": "Cedars-Sinai"
       }
     ],
     "fertility": [
       {
-        "title": "How does endometriosis affect fertility?",
-        "link": "https://medicalxpress.com/news/2026-12-endometriosis-affect-fertility.html",
-        "description": "Overview of how pelvic inflammation, tubal scarring, and potential impacts on egg quality and reserve can reduce fertility in endometriosis.",
-        "pubDate": "2026-12-17",
-        "author": "Medical Xpress"
+        "title": "‘I am truly grateful’: Endometriosis care, fertility treatment make motherhood possible - UChicago Medicine",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOTJseTNzVzVjTlBMVHIwOW05dkNzOEdlanBES3FTUC1IamlwUU1yYl9NdjN3b01ZUUxaTThzSVdQTnJDX2pucjVFYmJyZFpoYjBKYS0tVHJ3dlRaeElJaE51YXJjdHNjcVNfWEFVQkJ3bWVQWUhDX0x1WVc0ajhGbF9pdmtnT1N1UXM3NFd6S1owQ1JyOXJfal9BNVhmYmxLeUlIYzRlNm5pTjJPY3JiZXdQVQ?oc=5",
+        "description": "‘I am truly grateful’: Endometriosis care, fertility treatment make motherhood possible  UChicago Medicine",
+        "pubDate": "Mon, 18 May 2026 07:00:00 GMT",
+        "author": "UChicago Medicine"
       },
       {
-        "title": "Endometriosis Markers Rose After Dynamic Ultrasound at Fertility Center",
-        "link": "https://www.ajmc.com/view/endometriosis-markers-rose-after-dynamic-ultrasound-at-fertility-center",
-        "description": "Implementing dynamic ultrasound techniques increased detection of endometriosis soft markers at a Canadian fertility center from 6.6% to 10.3%.",
-        "pubDate": "2026-12-22",
-        "author": "AJMC"
+        "title": "The impact of endometriosis and uterine disorders on sex, fertility and pregnancy - Focus on Reproduction",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY1Npb1g1ZE01NmZEV19kcnl3NnJMaHFKbERUWTVkbVhpSzFKWjRHX293VHpoX1poMEwzOElPSkJZNE1MTHlMWjZtMjJOcXRfa0xVdmNCcjdlQXE0RGV1Q2JyaDlyYm9SNUpZRDZGQkN5Tnc5eGtpS0Q4WTlVRnlEUUFfUGFuVm5VWjFvY0ZfQWxndXpESGhROE11YkdYUlR1SkFRNmxmR0lQdzNSRHVOVUY1NTJEaWkyYlN4Z2dTQlJUbFNvVE9rNVpNU2JpVU1LYlE?oc=5",
+        "description": "The impact of endometriosis and uterine disorders on sex, fertility and pregnancy  Focus on Reproduction",
+        "pubDate": "Wed, 04 Feb 2026 08:00:00 GMT",
+        "author": "Focus on Reproduction"
       },
       {
-        "title": "Endometriosis Treatment: Why Medication May Protect Ovarian Reserve and Future Fertility Even With a 5-cm Ovarian Cyst",
-        "link": "https://health.chosun.com/english/site/data/html_dir/2026/12/28/2026122800525.html",
-        "description": "Specialist discusses preferring medical management to preserve ovarian function in younger patients with endometriomas before considering surgery.",
-        "pubDate": "2026-12-28",
-        "author": "Health Chosun"
+        "title": "NICE recommends new fertility pathway for endometriosis - Open Access Government",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0VaVlJmOEZKcVRpNjVqX2MxUGg2Y29MNV9kRjNFZGZCbHU3bEpFdTdGUmJSb0RzX2l2bEJ2Mk5ub1JjVU1UWC1fT2tadmI5eFpLVWtGTWpsQ2VnMFVXTlVjYmdDU0dRZklmd1pSOEY3My1xM2Rvb3lKb2M4QTM2UnExVWZWNWhhZzFyVm5fbllXUzI1WlJielB4M2J6Q0RUSFE?oc=5",
+        "description": "NICE recommends new fertility pathway for endometriosis  Open Access Government",
+        "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT",
+        "author": "Open Access Government"
       },
       {
-        "title": "Female Infertility and Endometriosis Share Genetic Liability with Miscarriage and Preterm Birth",
-        "link": "https://www.mdpi.com/2073-4425/18/1/10",
-        "description": "Genome-wide analysis shows shared genetic correlations between endometriosis, infertility, miscarriage, and preterm birth independent of BMI.",
-        "pubDate": "2026-12-23",
-        "author": "MDPI Genes"
+        "title": "Long-Term Effects of IVF on Women’s Health: Cancer Risk, Heart Disease, and Menopause - News-Medical",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdk51aC01TnZLRnJmbWVmZ19COG9oMzNJWjRmdmZJbi1aNGZobHp6ZGJTLVVUc3cwRDJoSWRuRURJUWdWeWo5czJzUzhVVnJObm5zRENyN1k4N2pPLWx1dklwVHp5Skgwdkx4SGRXaDVKOFVJN2VKXy1vS2JyeXdxbjVMNkVSdWlrRGNFX3E4SVFHd3FFNWtfX2lPSWI1elVENjREcER0V2tCdGgyeFltNHlhbkFmVzcxdnVHeDRFUlRZZHhqampB?oc=5",
+        "description": "Long-Term Effects of IVF on Women’s Health: Cancer Risk, Heart Disease, and Menopause  News-Medical",
+        "pubDate": "Thu, 05 Mar 2026 08:00:00 GMT",
+        "author": "News-Medical"
       },
       {
-        "title": "Is Egg Freezing Worthwhile for All Women With Endometriosis?",
-        "link": "https://www.medscape.com/viewarticle/egg-freezing-worthwhile-all-women-endometriosis-2026a10011p5",
-        "description": "Expert guidance on selective use of egg freezing for women with endometriosis, emphasizing counseling on expected yields and costs.",
-        "pubDate": "2026-10-08",
-        "author": "Medscape"
+        "title": "Efficacy of different pretreatments in IVF outcomes in patients with endometriosis: A systematic review and network meta‑analysis - Nature",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PUjhjdXJGX2wyakR5Y05vWmY0TXVQRVVvbU9lc0YwVWFSMko3VmhEVktSMkc0ZlA5V05IYkJpTGRScmR6ODZCWnd4UVZNQU12ZWZmZm5TQnFiWXJsRExV?oc=5",
+        "description": "Efficacy of different pretreatments in IVF outcomes in patients with endometriosis: A systematic review and network meta‑analysis  Nature",
+        "pubDate": "Mon, 18 May 2026 07:00:00 GMT",
+        "author": "Nature"
       },
       {
-        "title": "Endometriosis and Premature Ovarian Insufficiency",
-        "link": "https://www.endonews.com/incidence-and-factors-associated-with-premature-ovarian-insufficiency-a-population-based-cohort-study-macintyre-jn-pudwell-j-shellenberger-j-velez-mp-hum-reprod-2026-sep-1-41-9-1612-1621-nbsp",
-        "description": "Population study links endometriosis to elevated rates of premature ovarian insufficiency, underscoring need for fertility counseling.",
-        "pubDate": "2026-11-13",
-        "author": "EndoNews"
+        "title": "Trusting God’s design - St. Louis Review -",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OajVaNkd1bzNCM0c2R3lNd1MtTFgyVHVoTlZDaUdZVjJLbmlvR0JmVTJBVUFQUWgyVTJjcEVPZEdlUjk1al9IdXZ1MEh4eVZSdG1fNFJMQTBTZEthQ1NRQ0dMbG9Sd1VI?oc=5",
+        "description": "Trusting God’s design  St. Louis Review -",
+        "pubDate": "Fri, 13 Mar 2026 07:00:00 GMT",
+        "author": "St. Louis Review -"
       },
       {
-        "title": "Rare Ovary-sparing Surgery Helps Woman With Endometriosis Conceive Naturally",
-        "link": "https://www.bwhealthcareworld.com/article/rare-ovary-sparing-surgery-helps-woman-with-endometriosis-conceive-naturally-600993",
-        "description": "Specialized laparoscopic cystectomy preserved ovarian tissue in a patient with large bilateral endometriomas, enabling natural conception and term delivery.",
-        "pubDate": "2026-12-30",
-        "author": "BW Healthcare World"
+        "title": "Updated NICE fertility guidance includes specific path for endometriosis - Pulse Today",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY1JPQ2plMUdlS0JuQTFlSTRMeWpEWnRfbTJxZ3FDVkJpcWxwSnRRaU5BeG9HQ0tkZ05NYUkydjA2aWo4QURHS1ZfZjJVQXdFSEdjOWlzMm4tSU1qaDVkOUFwTXZPY2c1NHpyR1ZrT0FmX1Y4TjdqaDB2WUhEazk1a2tsYlpMTWdpWTcwSnUyek9jNkVlMmowN005TGF6bTg4QkhwbjRVSFllUmVfLXNuUk5memdTenhqTGZFZzJ0UndkeExub1NzeThwOG9qR3A2V3YzTHdUMmVCb0xGVXQtUVNXVzY0OXE4blJlOHpQX0o?oc=5",
+        "description": "Updated NICE fertility guidance includes specific path for endometriosis  Pulse Today",
+        "pubDate": "Thu, 02 Apr 2026 07:00:00 GMT",
+        "author": "Pulse Today"
       },
       {
-        "title": "Scientists Testing 16 Ovarian Samples Found Endometriosis Triggers DNA Breaks, but Melatonin Preserves Eggs",
-        "link": "https://www.bioscience.com.pk/en/subject/urban-studies/scientists-testing-16-ovarian-samples-found-endometriosis-triggers-dna-breaks-but-melatonin-preserves-eggs",
-        "description": "Study of human ovarian tissue and mouse models shows endometriosis causes DNA damage and follicle loss; melatonin protected the reserve without reducing lesions.",
-        "pubDate": "2026-12-23",
-        "author": "BioScience"
+        "title": "Maximising and Maintaining Fertility in Suspected or Confirmed Endometriosis: A Structured Narrative Review for Clinical Practice - Cureus",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTVpYa0VLTWozS1NqVzQtVkNoeGdKWl90OV9XZll0UFFiTTgtaUlIWmdXR0ZBNWFGWm95bkpySm03cVBwcXVLYnRERFkxejdFZ1lRN2tQc0oxbl92OWNsUHpBWlNyUjRaUXhvcENPY1VxRHNXcUVBODJ3S1FtTEo1bThqcU1xMGN0TTNFdlI1YmptdVJGOHZ6Y3dFMDRsVmNyZHJVbWd4WXBuR2E4cFc5WWEyOVFDUWtGa0ZuaE1vWUxMME5fRTNlNDY3YVFGbjJ4QS12eDlvMlZTaS1WNWtCOHJrbVI0bklGR3Y2WmVwTFFNdW1RWV82cmF6OA?oc=5",
+        "description": "Maximising and Maintaining Fertility in Suspected or Confirmed Endometriosis: A Structured Narrative Review for Clinical Practice  Cureus",
+        "pubDate": "Thu, 09 Jul 2026 07:00:00 GMT",
+        "author": "Cureus"
       }
     ],
     "medical": [
       {
-        "title": "Global genetic study reveals endometriosis pathways",
-        "link": "https://www.pennmedicine.org/news/global-genetic-study-reveals-endometriosis-pathways",
-        "description": "Nature Genetics paper from multi-biobank analysis maps 58 risk loci and 314 candidate genes, expanding understanding of disease biology across ancestries.",
-        "pubDate": "2026-11-24",
-        "author": "Penn Medicine"
+        "title": "Endometriosis and fibroids: Expert explains advances giving women less invasive treatment options - Mayo Clinic News Network",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcC13LTIyc0lwTGN0SC14VGp1UHNGcXZwNDc4eFNJTXl4ZjJJbmxQSGxCQ2ZNTlhvRGl5UnpCNGE2UlIyOVFRUk9WOXp4TVMxbmlhTTdfaFlsRzdMcEhuQ2g2QVFkWE9VamJUTmZ1X2cwN2U1LUdFWlN3TjVBdTZWUHRfZGhRcjdwZVp4d3RuUHNpb050eWpXb3NmaElZV05yQmgxZG55US13Nk84ME1zNEpKVTVRVEhqU1BqRk5oblkxZHNHclZSWld6WGRXci1MZFdGMGxxdXNMQXc?oc=5",
+        "description": "Endometriosis and fibroids: Expert explains advances giving women less invasive treatment options  Mayo Clinic News Network",
+        "pubDate": "Thu, 11 Jun 2026 07:00:00 GMT",
+        "author": "Mayo Clinic News Network"
       },
       {
-        "title": "New Target Emerges for Non-Hormonal Endometriosis Treatment",
-        "link": "https://www.technologynetworks.com/drug-discovery/news/non-hormonal-endometriosis-treatment-target-identified-in-new-study-418762",
-        "description": "Single-cell analysis identifies TREM2+ macrophages as drivers of immune dysfunction in endometriosis; antibody blockade reduced lesions in mice.",
-        "pubDate": "2026-12-02",
-        "author": "Technology Networks"
+        "title": "Is this the first disease-modifying treatment for endometriosis? - Drug Discovery News",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVE9WZm1sS0ZvRFI0YTlVVlJMYlZWSlFjWHhoWVJOX3NKS3dFVUh3SW1KaXdGcnBwUFRZbW4tamJwX0JxMEtFbVBCN0tVTWNGc3d3X0ZXMEU1azlxNjVwWmQtOHRnRlNGb0FKcEJxRG5kelkzRVVySXZiZTRNMGdxSUhUbGJNaHktTnpUeFp0MmtfdmZpczJIb0txTXVsWVh3d2ZSeEpn?oc=5",
+        "description": "Is this the first disease-modifying treatment for endometriosis?  Drug Discovery News",
+        "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
+        "author": "Drug Discovery News"
       },
       {
-        "title": "The ‘missed disease’ that affects 190 million: endometriosis drug shows early promise",
-        "link": "https://www.nature.com/articles/d41586-026-03042-x",
-        "description": "Nature highlights preclinical success of folic-acid-targeted niclosamide nanotherapy against macrophage-driven lesions.",
-        "pubDate": "2026-10-01",
-        "author": "Nature"
+        "title": "'It took years to get pain-relieving surgery - I hope a robot means others won't have to wait' - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84djF2Q3pHaGFReUhjWEZyRHdsRlo5WmdVMDVfSWtwTXB5VEZvWmZxdEZnaGhGcWg5SXB3VGN5UG5Od0hOdXBZYVlWbGJFZE1pcldKYUYyRzlXbTA?oc=5",
+        "description": "'It took years to get pain-relieving surgery - I hope a robot means others won't have to wait'  BBC",
+        "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
+        "author": "BBC"
       },
       {
-        "title": "Review examines pain mechanisms and offers a framework for personalized treatment of endometriosis",
-        "link": "https://healthmedicinet.com/pain-mechanisms-framework-personalized-treatment/",
-        "description": "Endocrine Reviews-style analysis integrates hormone, immune, and neural mechanisms to explain persistent pelvic pain in endometriosis.",
-        "pubDate": "2026-12-22",
-        "author": "Healthmedicinet"
+        "title": "The endometriosis breakthrough aiming to cut years of suffering - UK Research and Innovation (UKRI)",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUxTaFJnbENtcnY3LUNCMDJwcXF2R0gyZGM0dTVTZlU1MUVZYU5ZeGc3dzd5R1BNVGVOaV82Q1ZsdGs1MlUtV2tzLWYtQ2VpeDlScG5tLXZqa0ZpVGduajFTcmJEbkhKYktIbjZiNTJUVDMtS3ZodmRlcUR3bEdzZy12bzhUazFFWDlBSjh1Ym1TRnpRSlVoZE5BUllDdkF5X29uRDM2RGVjOEdxNnpLcGNLajZXR1VHdFV6aXg3QmFZaVp2MkthR3VR?oc=5",
+        "description": "The endometriosis breakthrough aiming to cut years of suffering  UK Research and Innovation (UKRI)",
+        "pubDate": "Wed, 27 May 2026 07:00:00 GMT",
+        "author": "UK Research and Innovation (UKRI)"
       },
       {
-        "title": "WSU team develops potential treatment for endometriosis",
-        "link": "https://news.wsu.edu/press-release/2026/09/21/wsu-team-develops-potential-treatment-for-endometriosis/",
-        "description": "Published in Advanced Healthcare Materials: single-dose targeted nanotherapy reduced lesion size, number, and pain sensitivity in mice.",
-        "pubDate": "2026-09-21",
-        "author": "Washington State University"
+        "title": "Recent advances may speed time to endometriosis diagnosis - University of Cincinnati",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHd1Um1OQUNuSGFwTzlfWXJzZ05Fb3h5WGZaRlh1MWlmbVcyVXpDbVJGbzJtOF82T29JMTJqZ0dKazhCY1lVN1BhRjNBNEFveS0zLUVwd2JfbEJoZXNlSlNyXzR4eEVFRUZKT0lvcjM3Mk0tMndDQTM2THFpMGJDUi12cGYyS2RDMUk3RV95OWRZcFNGa0dmWjFzZ1VSN3FEQlpCZXlB?oc=5",
+        "description": "Recent advances may speed time to endometriosis diagnosis  University of Cincinnati",
+        "pubDate": "Mon, 16 Mar 2026 07:00:00 GMT",
+        "author": "University of Cincinnati"
       },
       {
-        "title": "Endometriosis clinical trials in 2026: what's being tested, and where",
-        "link": "https://trialsforher.com/news/endometriosis-trials-2026/",
-        "description": "Snapshot of 172 recruiting studies, including GnRH antagonists (relugolix, linzagolix), HMI-115 prolactin blocker, and other agents.",
-        "pubDate": "2026-10-22",
-        "author": "TrialsForHer"
+        "title": "This International Women's Day, there's finally some good news on endometriosis - The University of Melbourne",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ2hUc18zNFBlU1V6SWVUQjdyWmNpaDMxTE5ENzdzOTRKWTZJMUxFdFh1MFRlVlo4TFB0ME55SUhTNWxtQ3p1X1g0NGdVYXZFdUVmSkMxemxnWlZOVUY0TXh2ZFFlOUZkQlB5OGcxTFJQQkNNall1UnA0UG9CS2FMM19qVTdOb0JoS3VfTzVyTTZRTkZWOHZoZWJ6dFprNDB1eU4tSVZnaUNZVHE4WjA4STMzUlFpMnF2?oc=5",
+        "description": "This International Women's Day, there's finally some good news on endometriosis  The University of Melbourne",
+        "pubDate": "Fri, 06 Mar 2026 08:00:00 GMT",
+        "author": "The University of Melbourne"
       },
       {
-        "title": "Large Genomic Study Identifies Key Endometriosis Pathways",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43231564/",
-        "description": "JAMA summary of the multi-ancestry GWAS implicating immune, inflammatory, and estrogen-related pathways in endometriosis.",
-        "pubDate": "2026-12-23",
-        "author": "JAMA / PubMed"
+        "title": "New drug for endometriosis could offer ‘breakthrough’ in treatment, scientists say - The Independent",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObThUb0QyeXoyZ1ZoYXBQcnFxRWt3cWQ0MFJ4Y3VEM1hKUl9pTVZMcEhVS3c4Y2dvLTFrelBqbjQ3bWMzb3dvcTNLVDR0MDJOdjBxQjZ1TDh6V2p6d19TdHd4TWpRMkxhdWgzam13RU5GQmZ1aDJjTzlabjdiNHNwQ0x1OWtTLXFYSXFtZjJzTVpxQmhJY0JFd2VjaE82dW42U3pxWlpBMk92bnJMZnBHRkc3YWlCYkltbEE?oc=5",
+        "description": "New drug for endometriosis could offer ‘breakthrough’ in treatment, scientists say  The Independent",
+        "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
+        "author": "The Independent"
       },
       {
-        "title": "A New Endometriosis Research Initiative Dedicated to Genomics",
-        "link": "https://www.endofound.org/a-new-endometriosis-research-initiative-dedicated-to-genomics",
-        "description": "Our Daughters Foundation partners with EndoFound and Cold Spring Harbor to fund genomics research on inherited risk and mechanisms.",
-        "pubDate": "2026-09-22",
-        "author": "Endometriosis Foundation of America"
+        "title": "Health Rounds: Blood test improves detection of endometriosis - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFVFZFVSbzJvYy1BWF9YSEJrOXJud1M3dlNDZ1ZmWDh3SnNTWnhxVHFib20xTFphZlNuMUNqUVpaOHNNb2RlSnVUZ1B4SXRyeWczc05KQ2dhUjJHVk42WDI4V0o3bDViZGtHbHRpREY1WDVnTk5ZVjQ5OG5ycnNFQTduUjJFb092YXhSb3ZGTV92U3cyM3l5UzZva2c0SGQ0Z1R2Y2k5OVd2eW9RY2oydjRfbGYtbl9Vc1NqQnB5TFNoUXNubWlJTw?oc=5",
+        "description": "Health Rounds: Blood test improves detection of endometriosis  Reuters",
+        "pubDate": "Wed, 18 Mar 2026 07:00:00 GMT",
+        "author": "Reuters"
       }
     ],
     "heartwarming": [
       {
-        "title": "Dublin woman celebrated Christmas pain-free for first time in decades, after endometriosis surgery abroad",
-        "link": "https://www.independent.ie/irish-news/dublin-woman-celebrated-christmas-pain-free-for-first-time-in-decades-after-endometriosis-surgery-abroad/a/166674220.html",
-        "description": "Anne-Marie Jones, 28, reports her first pain-free Christmas since childhood after specialist excision surgery in Spain that freed adhesions and restored hope for fertility.",
-        "pubDate": "2026-12-29",
-        "author": "Irish Independent"
+        "title": "Allison Dussliere - Women's Health and Robotic Surgery, Patient Story - MercyOne",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkQ0NDQwcXpVQUFCZ0FEWGI2aURHR3J3dkY3dGxPMDRLbnpxdkQxM2d1NTduUlZISVVPRnBDbDlYWmkwZlVKdkJNRmxERlRvTWY3OG41SWFuNU43QTZoajcyLTBIVTNwMDE0Y1M3Tmd0a3lNTGw0TWtSWlBvMWpLSXpTZjZ2VlRVOWcxb2syTUNoRHdwLW95VjhFR1UzZUU?oc=5",
+        "description": "Allison Dussliere - Women's Health and Robotic Surgery, Patient Story  MercyOne",
+        "pubDate": "Thu, 23 Jul 2026 18:51:04 GMT",
+        "author": "MercyOne"
       },
       {
-        "title": "North Yorkshire woman says endometriosis has cost her key moments",
-        "link": "https://www.bbc.co.uk/news/articles/ckjwjeq8nzngo",
-        "description": "After more than a decade of severe pain and NHS delays, Emily Keal traveled to India for surgery and is recovering while reflecting on missed life events.",
-        "pubDate": "2026-12-30",
-        "author": "BBC News"
-      },
-      {
-        "title": "Caitlin Hahn Was Finally Diagnosed with Severe Endometriosis After Being “Bullied” into an Appointment",
-        "link": "https://www.endofound.org/caitlin-hahn-stage-3-4-endometriosis-story",
-        "description": "Nurse Caitlin Hahn’s colleagues urged her to seek care; excision surgery revealed extensive stage III-IV disease and brought major symptom relief.",
-        "pubDate": "2026-10-09",
+        "title": "Caitlin Hahn Was Finally Diagnosed with Severe Endometriosis After Being “Bullied” into an Appointment - Endometriosis Foundation of America",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BNWpPQUVJcHZzM091YnhudjNURml2cE1EeEJVaGpTOUt2YnlQX3lpY1dJZHRNdHlaVVVaeXhlNGVfU3owOGxJbWpSUzNITndZbDZnSlVEeGpYOXlKRVI1VXNIVmpRc29HUENuNW9zNTdGX2w1dXpj?oc=5",
+        "description": "Caitlin Hahn Was Finally Diagnosed with Severe Endometriosis After Being “Bullied” into an Appointment  Endometriosis Foundation of America",
+        "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT",
         "author": "Endometriosis Foundation of America"
       },
       {
-        "title": "Mom Who’s Fought Endometriosis Since Age 14 Leads Family’s $130,000 Giving Effort for EndoFound",
-        "link": "https://www.endofound.org/sam-kiesman-endometriosis-130000-giving-effort",
-        "description": "After successful excision and hysterectomy, Sam Kiesman and her family committed major gifts to education and research to help change the story for others.",
-        "pubDate": "2026-11-24",
+        "title": "Rethinking complex gynecologic care starts with listening - Medical University of South Carolina (MUSC)",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmMzUmg1NFJBcWdZUHR6N1dETU50bVowYTl2akZsb1ZHOXM1V2FJVWZ3ZndLUmJjcHBQMU90SnNkbHplRGxBVGI0ckp5VVQ0VlRIczRCUXZqaGhBNjJVNnVFd1BuUXdDMUNYWjVicVFFVGc0aWlzUWplb1FrX2haWmZZTFZCSldzWDh3UA?oc=5",
+        "description": "Rethinking complex gynecologic care starts with listening  Medical University of South Carolina (MUSC)",
+        "pubDate": "Tue, 21 Apr 2026 07:00:00 GMT",
+        "author": "Medical University of South Carolina (MUSC)"
+      },
+      {
+        "title": "Princess Williams: Endometriosis Patient Story - Cleveland Clinic",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQUU4RjRYWU40UVYzZ2FmcGhXZ0JhSmRWRVpwVUVYWUJJU3J6N3BIWkdCQ0tHcW92cjJfSm12YncyVnRFbXRpRmhKeDN2cWVLTGhadV9jTUJNYnVUbFh0MUFBWWk4c2ZzbkVEdWFPcUloMTVITnNvU3hWcUdlVjZsci1uOG5TNk1nM3lidjJwenVlNzF4S0NpbE15MW9wMFlBUEFxZnhrbG9TNjdsUUM1Y3hqMFppOVowSVdqbGx1Y0FVejNHeUdaSFh2TEtuQnQtOGE3RmdQN0ZhcV9QdkpJOA?oc=5",
+        "description": "Princess Williams: Endometriosis Patient Story  Cleveland Clinic",
+        "pubDate": "Thu, 26 Feb 2026 20:19:37 GMT",
+        "author": "Cleveland Clinic"
+      },
+      {
+        "title": "Lotus Endometriosis Institute Expands Robotic Excision Surgery As Demand Grows - USA Today",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXEyY0ZTenJMdE5FbHd2NWhjeGh0R0xtZ0o2b0Q1ejZ6ODZpc001dVVxc0hJc1lTdWpUSDEzZDBzSHBvM3Bzc0R6OWk0dW1zOEdOQzNLcDdsSWZNVDZ4bEQ4bTlIYW9JQ1FMcl9fcGZLNmxsQkdZNXE1Ujh2Mzc4UjRXNXFRaXozd2dEcDdGWVJDcXJYakZaazJDZ2VQbHY2eTJvUEMzSEhEZktuWk1zUGg0OFhMT0ZLcXkwVTItR1B4MFZQcE1ZTVZn?oc=5",
+        "description": "Lotus Endometriosis Institute Expands Robotic Excision Surgery As Demand Grows  USA Today",
+        "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT",
+        "author": "USA Today"
+      },
+      {
+        "title": "Redefining Endometriosis Pain & Care: The Vagus Nerve & The Biology of Pain at the 17th Annual Medical Conference and Patient Day - Endometriosis Foundation of America",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMExkZ0Mxd19vcUFiWmRPVHZLcmJtRkxtUlM4SHc4emFjQkRxSzNKZGFRU0VoZlZBdDR3V3Zvc3IyQ3NPRWp3TjFranZGbk1PS3QzOTAtOGk5THAwTUI0LURoQW9RcHVldmRDUFM4eHlRVE82QzJTTEloSDJxOFZVN3dqWksyb0hCd3RMMTNvTDVlMXUzeDBWbUh3YjR4Y3JpekNfcm9vVFM4M3V3ZE9aN0QycHMyQTN0NkdpZEl2Q1h1MlZh?oc=5",
+        "description": "Redefining Endometriosis Pain & Care: The Vagus Nerve & The Biology of Pain at the 17th Annual Medical Conference and Patient Day  Endometriosis Foundation of America",
+        "pubDate": "Tue, 31 Mar 2026 07:00:00 GMT",
         "author": "Endometriosis Foundation of America"
       },
       {
-        "title": "Years of Dismissed Pain, One Life-Changing Diagnosis",
-        "link": "https://www.nychealthandhospitals.org/pressrelease/years-of-dismissed-pain-one-life-changing-diagnosis/",
-        "description": "After 15 years of unexplained pain, Jennifer Grant found relief at NYC Health + Hospitals through complex excision of a large endometrioma.",
-        "pubDate": "2026-09-08",
-        "author": "NYC Health + Hospitals"
+        "title": "Why Canadian women are going to Mexico for endometriosis care - CBC",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYWUFQeklJZDVqTUZGQ3QyMHR0STN3WW45ZWhBZV9IVUJzR0dnNWxRY0tmd0U0X2xlR21LMlczQzh3Vy1aLUJncGFoeUhDY3hsMlUyb1lZQ3pUUQ?oc=5",
+        "description": "Why Canadian women are going to Mexico for endometriosis care  CBC",
+        "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT",
+        "author": "CBC"
       },
       {
-        "title": "Kara Tersigni Finds Relief After Stage IV Endometriosis Surgery",
-        "link": "https://www.endofound.org/kara-tersigni-stage-iv-endometriosis-surgery-story",
-        "description": "Following specialist excision for extensive bowel and pelvic disease plus adenomyosis, Kara reports living without the pain that once controlled her life.",
-        "pubDate": "2026-08-07",
-        "author": "Endometriosis Foundation of America"
-      },
-      {
-        "title": "After 20 Years Of Pain, Zoë Armstrong Finally Received An Endometriosis Diagnosis",
-        "link": "https://www.endofound.org/with-no-answers-for-my-pain-for-nearly-two-decades-im-finally-finding-my-way-forward",
-        "description": "Zoë Armstrong shares her journey from decades of dismissed symptoms to excision surgery and ongoing advocacy while managing comorbidities.",
-        "pubDate": "2026-06-25",
-        "author": "Endometriosis Foundation of America"
-      },
-      {
-        "title": "After Five Miscarriages in Three Years Due to Endometriosis, I Persisted and Had Excision Surgery—and Two Miracle Babies",
-        "link": "https://www.endofound.org/after-five-miscarriages-in-three-years-due-to-endometriosis-i-persisted-and-had-excision-surgeryand-",
-        "description": "Bryn Jones describes how stage IV excision after years of unexplained miscarriages led to natural conception and two healthy children.",
-        "pubDate": "2026-05-15",
-        "author": "Endometriosis Foundation of America"
+        "title": "‘How I knew I had endometrial cancer’: Survivors share their stories - UT MD Anderson",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRmM5Rm11Smk1bjRUTjlBS2JQQVBBZ3N2bGxYVUdwUGJCbFJwdFNqQjZKWERTWWFmN1M5cEJZT2VoOGNGbThjN2dzNjBKU01NeEhJV3VEWGdPdG9YLXVtdHFLakI5eXpCRmQ0VWxtZWdqRHFDS2dHMFFURDBMQ215Vk11Zkw5eEVPYTEyaDIzdG8xVlpmdDhSbUF6b3dLaFdZY2xCaEdSekNXYlk5R2pQU1BrNUItNEcyMFN0WURsUFlIbldDZmFsTFVGLXg2YnhfbS1sUA?oc=5",
+        "description": "‘How I knew I had endometrial cancer’: Survivors share their stories  UT MD Anderson",
+        "pubDate": "Tue, 16 Jun 2026 07:00:00 GMT",
+        "author": "UT MD Anderson"
       }
     ]
+  },
+  "fetch": {
+    "endo": 8,
+    "womens": 8,
+    "fertility": 8,
+    "medical": 8,
+    "heartwarming": 8
   }
 }
