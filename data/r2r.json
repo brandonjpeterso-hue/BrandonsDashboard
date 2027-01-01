@@ -1,1 +1,511 @@
-PLACEHOLDER
+{
+  "updatedAt": "2027-01-01",
+  "note": "Refreshed on the 1st of each month. Past events still hide daily in the browser. Competitor prices mostly kept — no confirmed public menu changes for Dutch Bros, Higher Grounds, or Starbucks Denton. West Oak latte confirmed $4.75 on their Toast menu. Winter DCM continues indoors through January and Feb 28.",
+  "events": [
+    {
+      "title": "Denton Community Market Winter Market",
+      "start": "2027-01-03",
+      "until": "2027-02-28",
+      "recurring": "weekly-sat",
+      "dateLabel": "Saturdays in January + Feb 28, 9 AM–1 PM",
+      "desc": "Indoor at Denton Civic Center, 321 E McKinney St. Weekly winter market with produce, makers, baked goods, and food vendors. Outdoor season resumes March 7 at 317 W Mulberry.",
+      "link": "https://www.dentonmarket.org/",
+      "icon": "🏠"
+    },
+    {
+      "title": "Denton’s Dummest Marathon",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "dateLabel": "Friday, Jan 1 · morning",
+      "desc": "Denton Courthouse on the Square. Annual New Year’s Day tradition: runners do 131 laps for a full marathon. Free to spectate. Good post-run coffee opportunity.",
+      "link": "https://dentoncommunityvoice.com/events-calendar/",
+      "icon": "🏃"
+    },
+    {
+      "title": "MLK Jr. Day Celebration",
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "dateLabel": "Monday, Jan 18 · community hours",
+      "desc": "MLK Jr. Recreation Center, 1300 Wilson St, Denton. Free community celebration with activities. Good nearby coffee traffic day.",
+      "link": "https://mycoffeeexplorer.com/guides/denton/events",
+      "icon": "✊"
+    },
+    {
+      "title": "Denton Black Film Festival",
+      "start": "2027-01-27",
+      "end": "2027-01-31",
+      "dateLabel": "Wed–Sun, Jan 27–31",
+      "desc": "Various venues in Denton (Alamo Drafthouse, Campus Theatre, etc.). 13th annual with 90 films, panels, music, and workshops. Theme: Together We Make. Virtual extension through Feb 7. Downtown crowds.",
+      "link": "https://www.localprofile.com/arts-culture/denton-black-film-festival-returns-in-2027-with-90-films-13181813",
+      "icon": "🎬"
+    },
+    {
+      "title": "Denton Mardi Gras",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "dateLabel": "Saturday, Feb 6 · 7–11 PM",
+      "desc": "Greater Denton Arts Council, 400 E Hickory St. Sixth annual Rhythm & Roux — live music, traditional flavors, festive drinks. Benefits Denton County Adoption Day. Ages 21+. Food and drink heavy.",
+      "link": "https://www.eventbrite.com/e/denton-mardi-gras-2027-tickets-2002942860012",
+      "icon": "🎭"
+    },
+    {
+      "title": "Denton Galentine’s Market",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "dateLabel": "Sunday, Feb 14 · 12–4 PM",
+      "desc": "Harvest House, 331 E Hickory St, Denton. Shop local small businesses, handmade finds, Valentine’s gifts, and treats. Girls’ day out with sipping and shopping. Vendor and food friendly.",
+      "link": "https://allevents.in/denton/denton-galentines-market/200031398247152",
+      "icon": "💕"
+    },
+    {
+      "title": "Denton Community Market (Outdoor Season Resumes)",
+      "start": "2027-03-07",
+      "until": "2027-12-20",
+      "recurring": "weekly-sat",
+      "dateLabel": "Saturdays from Mar 7, 9 AM–1 PM",
+      "desc": "Returns outdoors to Denton County Historical Park, 317 W Mulberry. Producer market with food vendors, live music, kids activities. Yoga at 9:30 behind the Quaker House.",
+      "link": "https://www.dentonmarket.org/",
+      "icon": "🧑‍🌾"
+    }
+  ],
+  "deals": [
+    {
+      "supplier": "Function Coffee Co",
+      "location": "Northlake, TX",
+      "promo": "Local Northlake roaster (husband-and-wife). Retail subscribe-and-save up to 15% + free shipping over $50. Wholesale, white-label, and private-label available with no crazy minimums; contact for cafe pricing. Expanding roasting facility. No current first-order special listed.",
+      "link": "https://www.functioncoffeeco.com/pages/wholesale",
+      "badge": "🏠 Local"
+    },
+    {
+      "supplier": "Texas Coffee Traders",
+      "location": "Austin, TX",
+      "promo": "Wholesale since 1981 (family-owned). $5 delivery on orders of 10 lb+ coffee (or four cases iced tea). Custom blends, private labeling, training, and next-day delivery in Central Austin. BlueCart online ordering available. No free-shipping threshold or first-order special verified.",
+      "link": "https://www.texascoffeetraders.com/sales",
+      "badge": "⭐ Texas Staple"
+    },
+    {
+      "supplier": "KMO Coffee",
+      "location": "Dallas–Fort Worth / Millville NJ",
+      "promo": "Free shipping on 40 lb+. Same-day roast and ship on orders before 1 PM. Seasonal/flavored options including winter specials. Volume pricing and monthly specials. No new-account special verified. Call 1-800-652-5282 for pricing.",
+      "link": "https://www.kmocoffee.com/",
+      "badge": "🚚 40 lb ship"
+    },
+    {
+      "supplier": "Coffee Wholesale USA",
+      "location": "Nationwide",
+      "promo": "Syrups, sauces, cups, and equipment at wholesale pricing. Same-day shipping was not on the current homepage — call (866) 570-0498 to confirm. No first-order special verified.",
+      "link": "https://cw-usa.com/",
+      "badge": "📦 Supplies"
+    },
+    {
+      "supplier": "Covoya Coffee",
+      "location": "Online / multi-warehouse",
+      "promo": "Green-coffee importer. Standing full-pallet discount: $300 off eligible 10/20/30-bag pallets (online immediate-release only, select coffees). No cafe subscription discount listed. Account required for live pricing.",
+      "link": "https://www.covoyacoffee.com/",
+      "badge": "🌿 Green Coffee"
+    },
+    {
+      "supplier": "Java City",
+      "location": "Sacramento / Ships Nationwide",
+      "promo": "Turn-key wholesale programs since 1985. Current site points to inquiry form for wholesale. No free consultation or first-order special verified on wholesale page.",
+      "link": "https://javacity.com/wholesale-coffee-beans/",
+      "badge": "🛠️ Full Service"
+    },
+    {
+      "supplier": "Driven Coffee",
+      "location": "Online",
+      "promo": "Craft wholesale roaster for cafes and foodservice. No first-order discount or free sample kit currently listed on the wholesale page. Contact for pricing.",
+      "link": "https://www.drivencoffee.com/pages/wholesale",
+      "badge": "☕ Wholesale"
+    }
+  ],
+  "competitors": [
+    {
+      "shop": "Roast to Roost (You!)",
+      "distance": "—",
+      "latte": "$4.99",
+      "signature": "Giant Cinnamon Roll",
+      "sigPrice": "$3.99",
+      "edge": "Scratch-made, only in Ponder, community favorite",
+      "isYou": true
+    },
+    {
+      "shop": "Dutch Bros",
+      "distance": "~12 mi",
+      "latte": "$5.25",
+      "signature": "Rebel Energy",
+      "sigPrice": "$5.50",
+      "edge": "You’re local, they’re a chain — people notice",
+      "isYou": false
+    },
+    {
+      "shop": "Higher Grounds",
+      "distance": "~15 mi",
+      "latte": "$4.75–$5.25",
+      "signature": "Specialty Pour-Over",
+      "sigPrice": "$5.50–$6",
+      "edge": "Your cinnamon rolls are a destination draw",
+      "isYou": false
+    },
+    {
+      "shop": "West Oak Coffee Bar",
+      "distance": "~18 mi",
+      "latte": "$4.75",
+      "signature": "Yam Spice / Maple Leaf Latte",
+      "sigPrice": "$5.95",
+      "edge": "Closer to Ponder families, friendlier vibe",
+      "isYou": false
+    },
+    {
+      "shop": "Starbucks (Denton)",
+      "distance": "~14 mi",
+      "latte": "$5.75+",
+      "signature": "Frappuccino",
+      "sigPrice": "$6.25+",
+      "edge": "You’re cheaper, fresher, and they know your name",
+      "isYou": false
+    }
+  ],
+  "socialTrends": [
+    {
+      "name": "Post-holiday peppermint fade",
+      "emoji": "🍫",
+      "platform": "Winter 2027 · snapshot",
+      "desc": "Peppermint and bark drinks still appear but are tapering as January resets hit.",
+      "ponderSpin": "Offer a last-call peppermint bark mocha paired with a mini cinnamon roll for early January."
+    },
+    {
+      "name": "Gingerbread still cozy",
+      "emoji": "🏠",
+      "platform": "Cafe menus · snapshot",
+      "desc": "Warm ginger and molasses profiles linger into the new year for cold mornings.",
+      "ponderSpin": "Keep the gingerbread latte on the board and pair it with a kids size for school-return traffic."
+    },
+    {
+      "name": "Mexican hot chocolate / Lions Cocoa",
+      "emoji": "🌶️",
+      "platform": "Local feeds · snapshot",
+      "desc": "Cinnamon + optional chili hot chocolate remains a Texas cold-weather staple.",
+      "ponderSpin": "Chalk a Lions Cocoa for any winter sports or community events; optional espresso shot."
+    },
+    {
+      "name": "Brown sugar oat shaker",
+      "emoji": "👞",
+      "platform": "TikTok · snapshot",
+      "desc": "Shaken espresso with brown sugar and oat milk is a reliable iced order even in winter.",
+      "ponderSpin": "Use the same brown sugar as the cinnamon-roll filling so the menu rhymes."
+    },
+    {
+      "name": "Valentine’s pink drinks preview",
+      "emoji": "💕",
+      "platform": "Instagram · snapshot",
+      "desc": "Pink lattes, strawberry, and rose flavors start appearing ahead of mid-February.",
+      "ponderSpin": "Test a strawberry-rose or pink pecan latte for the Galentine’s Market crowd on Feb 14."
+    }
+  ],
+  "schoolYear": {
+    "start": "2026-08-05",
+    "end": "2027-05-20",
+    "fourDayStart": "2026-10-02"
+  },
+  "schoolHighlights": [
+    {
+      "label": "Labor Day — no school",
+      "when": "Monday, Sep 7, 2026"
+    },
+    {
+      "label": "4-day week begins",
+      "when": "Fridays off starting Oct 2, 2026"
+    },
+    {
+      "label": "Thanksgiving break",
+      "when": "Nov 23–27, 2026"
+    },
+    {
+      "label": "Winter break",
+      "when": "Dec 18, 2026 – Jan 4, 2027 (students return Jan 5)"
+    },
+    {
+      "label": "Spring break",
+      "when": "Mar 15–19, 2027"
+    },
+    {
+      "label": "No school",
+      "when": "Friday, Mar 26, 2027"
+    },
+    {
+      "label": "Last day of school",
+      "when": "Thursday, May 20, 2027"
+    }
+  ],
+  "noSchool": [
+    {
+      "start": "2026-09-07",
+      "end": "2026-09-07",
+      "reason": "Labor Day"
+    },
+    {
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "reason": "Thanksgiving break"
+    },
+    {
+      "start": "2026-12-18",
+      "end": "2027-01-04",
+      "reason": "Winter break"
+    },
+    {
+      "start": "2027-03-15",
+      "end": "2027-03-19",
+      "reason": "Spring break"
+    },
+    {
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "reason": "Student holiday"
+    },
+    {
+      "start": "2027-05-21",
+      "end": "2027-08-01",
+      "reason": "Summer break"
+    }
+  ],
+  "football": [
+    {
+      "date": "2026-08-28",
+      "opponent": "Paradise",
+      "home": false,
+      "time": "7:00 PM",
+      "result": "L 32–42"
+    },
+    {
+      "date": "2026-09-04",
+      "opponent": "Castleberry",
+      "home": true,
+      "time": "7:00 PM",
+      "result": "W 60–0"
+    },
+    {
+      "date": "2026-09-11",
+      "opponent": "Farmersville",
+      "home": true,
+      "time": "7:00 PM",
+      "result": "L 16–35"
+    },
+    {
+      "date": "2026-09-18",
+      "opponent": "Bridgeport",
+      "home": false,
+      "time": "7:00 PM",
+      "result": "W 58–0"
+    },
+    {
+      "date": "2026-09-25",
+      "opponent": "Waco Connally",
+      "home": false,
+      "time": "7:00 PM",
+      "result": "W 51–26"
+    },
+    {
+      "date": "2026-10-09",
+      "opponent": "Gainesville",
+      "home": false,
+      "time": "7:00 PM",
+      "district": true,
+      "result": "W 75–0"
+    },
+    {
+      "date": "2026-10-16",
+      "opponent": "Lake Worth",
+      "home": true,
+      "time": "7:00 PM",
+      "district": true,
+      "result": "W 66–0"
+    },
+    {
+      "date": "2026-10-23",
+      "opponent": "Van Alstyne",
+      "home": false,
+      "time": "7:00 PM",
+      "district": true,
+      "result": "L 14–56"
+    },
+    {
+      "date": "2026-10-30",
+      "opponent": "Sanger",
+      "home": false,
+      "time": "7:00 PM",
+      "district": true,
+      "result": "L 27–41"
+    },
+    {
+      "date": "2026-11-06",
+      "opponent": "Krum",
+      "home": true,
+      "time": "7:00 PM",
+      "district": true,
+      "result": "L 28–42"
+    },
+    {
+      "date": "2026-11-12",
+      "opponent": "Glen Rose",
+      "home": false,
+      "time": "7:00 PM",
+      "result": "L 14–21"
+    }
+  ],
+  "drinksBySeason": {
+    "spring": [
+      {
+        "name": "Lavender Honey Latte",
+        "emoji": "💜",
+        "desc": "Espresso with local honey, steamed milk and a touch of lavender syrup. Light and floral.",
+        "tip": "Top with dried lavender buds for a pretty presentation."
+      },
+      {
+        "name": "Texas Pecan Cold Brew",
+        "emoji": "🥜",
+        "desc": "Slow-steeped cold brew with house-made pecan syrup and a splash of oat milk.",
+        "tip": "Use locally sourced pecans for that real Texas flavor."
+      },
+      {
+        "name": "Strawberry Matcha Lemonade",
+        "emoji": "🍓",
+        "desc": "Iced matcha layered over fresh strawberry puree and sparkling lemonade.",
+        "tip": "Beautiful Instagram-worthy layers!"
+      },
+      {
+        "name": "Cinnamon Roll Latte",
+        "emoji": "🍪",
+        "desc": "Inspired by your famous scratch-made cinnamon rolls — cinnamon, brown sugar, cream cheese foam.",
+        "tip": "Pair with an actual cinnamon roll for the ultimate combo deal."
+      },
+      {
+        "name": "Honey Bee Flat White",
+        "emoji": "🐝",
+        "desc": "Velvety flat white sweetened with raw local honey and a light dusting of cinnamon.",
+        "tip": "Source honey from Denton County beekeepers for a hyper-local story."
+      },
+      {
+        "name": "Mint Mocha Iced",
+        "emoji": "🌿",
+        "desc": "Rich chocolate mocha poured over ice with fresh mint and whipped cream.",
+        "tip": "Muddle real mint leaves for a garden-fresh twist."
+      }
+    ],
+    "summer": [
+      {
+        "name": "Watermelon Agua Fresca Coffee",
+        "emoji": "🍉",
+        "desc": "Cold brew meets fresh watermelon agua fresca — surprisingly refreshing.",
+        "tip": "Perfect for 100+ degree days. Serve in Mason jars."
+      },
+      {
+        "name": "Coconut Vanilla Cold Brew",
+        "emoji": "🥥",
+        "desc": "Smooth cold brew, coconut cream and Madagascar vanilla over crushed ice.",
+        "tip": "Freeze coconut milk into cubes so it never gets watered down."
+      },
+      {
+        "name": "Peach Sweet Tea Espresso",
+        "emoji": "🍑",
+        "desc": "A true Texas fusion — sweet peach tea with a shot of espresso over ice.",
+        "tip": "Use Hill Country peaches when in season."
+      },
+      {
+        "name": "Mexican Horchata Latte",
+        "emoji": "🥛",
+        "desc": "Creamy cinnamon-rice milk horchata mixed with espresso. Sweet and spiced.",
+        "tip": "Batch the horchata base daily for consistent creaminess."
+      },
+      {
+        "name": "Frozen Caramel Macchiato",
+        "emoji": "🧊",
+        "desc": "Blended espresso with caramel, vanilla and milk — frozen to perfection.",
+        "tip": "Drizzle caramel inside the cup for a beautiful spiral effect."
+      },
+      {
+        "name": "Blueberry Lemon Cold Brew",
+        "emoji": "🫐",
+        "desc": "Bright blueberry compote and lemon zest stirred into nitrogen cold brew.",
+        "tip": "Garnish with a lemon wheel and a few fresh berries."
+      }
+    ],
+    "fall": [
+      {
+        "name": "Ponder Pecan Roll Latte",
+        "emoji": "🥜",
+        "desc": "Toasted Texas pecans, brown sugar, and cinnamon with espresso and steamed milk. Same spice family as the rolls.",
+        "tip": "Pecan is trending hard this fall. Upsell with a mini roll."
+      },
+      {
+        "name": "Apple Cider Americano",
+        "emoji": "🍎",
+        "desc": "Hot cider cut with a double shot. Small, fast, and bleacher-friendly for Friday nights.",
+        "tip": "Batch the cider. Shot it to order so it does not sit and thin out."
+      },
+      {
+        "name": "Maple Pecan Cold Foam",
+        "emoji": "🍁",
+        "desc": "Cold brew or chai with maple foam and toasted pecans. Still the iced order on warm November afternoons.",
+        "tip": "Toast the pecans in the morning so the truck smells like the drink."
+      },
+      {
+        "name": "Pumpkin Brûlée Latte",
+        "emoji": "🎃",
+        "desc": "Real pumpkin puree, warm spices, espresso, and a torched brown-sugar cap.",
+        "tip": "A pinch of cayenne is the Texas version. Torch only if the line is short."
+      },
+      {
+        "name": "Lions Cocoa",
+        "emoji": "🏈",
+        "desc": "Mexican hot chocolate with cinnamon, optional espresso shot, whipped cream.",
+        "tip": "Chalk it for home games. Offer a kids size without the shot."
+      },
+      {
+        "name": "Brown Sugar Oat Shaker",
+        "emoji": "👞",
+        "desc": "Shaken espresso, brown-sugar syrup, oat milk. Reliable iced order into November.",
+        "tip": "Use the same brown sugar as the cinnamon-roll filling so the menu rhymes."
+      }
+    ],
+    "winter": [
+      {
+        "name": "Gingerbread Latte",
+        "emoji": "🏠",
+        "desc": "Warm ginger, molasses and cinnamon espresso with whipped cream and cookie crumbs.",
+        "tip": "Serve with a mini gingerbread man perched on the rim."
+      },
+      {
+        "name": "Peppermint Bark Mocha",
+        "emoji": "🍫",
+        "desc": "White and dark chocolate mocha with real peppermint and crushed candy cane or bark topping.",
+        "tip": "Use white chocolate shavings or a mini peppermint bark piece for the photo."
+      },
+      {
+        "name": "Mexican Hot Chocolate / Lions Cocoa",
+        "emoji": "🌶️",
+        "desc": "Rich dark chocolate, cinnamon, optional chili, topped with whipped cream. Optional espresso shot.",
+        "tip": "Use Ibarra chocolate for authenticity. Offer a kids size without the shot for community events."
+      },
+      {
+        "name": "Eggnog Espresso",
+        "emoji": "🥚",
+        "desc": "Creamy eggnog steamed with espresso and a dusting of fresh nutmeg.",
+        "tip": "Offer a dairy-free version with oat-based nog. Perfect for cold mornings."
+      },
+      {
+        "name": "Cranberry Orange Americano",
+        "emoji": "🍊",
+        "desc": "Bright cranberry syrup and orange zest over a classic hot Americano.",
+        "tip": "Garnish with a dehydrated orange wheel — gorgeous and shelf-stable."
+      },
+      {
+        "name": "Fireside S’mores Mocha",
+        "emoji": "🔥",
+        "desc": "Chocolate mocha with graham cracker crumbs and toasted marshmallow cream.",
+        "tip": "Toast the marshmallow with a torch tableside for a fun experience. Great for cold nights."
+      }
+    ]
+  }
+}
