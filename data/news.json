@@ -1,1 +1,297 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "status": "ok",
+  "updated": "2027-01-01",
+  "note": "Monthly snapshot. Not a live feed.",
+  "sections": {
+    "endo": [
+      {
+        "title": "Global genetic study reveals endometriosis pathways",
+        "link": "https://www.pennmedicine.org/news/global-genetic-study-reveals-endometriosis-pathways",
+        "description": "Multi-ancestry analysis of over 1 million women identifies 58 genomic regions (including 27 new) and 314 genes linked to endometriosis, highlighting immune, inflammation, and hormone pathways.",
+        "pubDate": "2026-11-24",
+        "author": "Penn Medicine"
+      },
+      {
+        "title": "New Target Emerges for Non-Hormonal Endometriosis Treatment",
+        "link": "https://www.technologynetworks.com/drug-discovery/news/non-hormonal-endometriosis-treatment-target-identified-in-new-study-418762",
+        "description": "Researchers found that blocking TREM2 on macrophages restored immune cell activity and reduced endometriosis lesions in mouse models, offering a potential non-hormonal treatment path.",
+        "pubDate": "2026-12-02",
+        "author": "Technology Networks"
+      },
+      {
+        "title": "The ‘missed disease’ that affects 190 million: endometriosis drug shows early promise",
+        "link": "https://www.nature.com/articles/d41586-026-03042-x",
+        "description": "A targeted nanotherapy adapting niclosamide shrank lesions and reduced pain sensitivity in mouse models by focusing on disease-driving macrophages.",
+        "pubDate": "2026-10-01",
+        "author": "Nature"
+      },
+      {
+        "title": "2026 endometriosis highlights: Top 10 most-read stories",
+        "link": "https://www.contemporaryobgyn.net/view/2026-endometriosis-highlights-top-10-most-read-stories",
+        "description": "Year-in-review covers average 10-11 year diagnostic delays, AI for ultrasound diagnosis, FDA IND clearance for ENDO-205 nonhormonal peptide, and other advances.",
+        "pubDate": "2026-12-24",
+        "author": "Contemporary OB/GYN"
+      },
+      {
+        "title": "A Year of Progress in Science, Diagnosis, and Access to Care for Endometriosis",
+        "link": "https://swhr.org/a-year-of-progress-in-science-diagnosis-and-access-to-care-for-endometriosis/",
+        "description": "Summary of 2026 advances including ACOG clinical guidance allowing treatment without surgical confirmation, CARE Act proposals, and RADx diagnostic challenge winners.",
+        "pubDate": "2026-12-02",
+        "author": "Society for Women's Health Research"
+      },
+      {
+        "title": "Endometriosis: What the Recent ACOG Guidelines Got Right — and What They Got Wrong",
+        "link": "https://opmed.doximity.com/articles/endometriosis-what-the-recent-acog-guidelines-got-right-and-what-they-got-wrong",
+        "description": "Commentary on ACOG's 2026 shift toward symptom-based clinical diagnosis and ultrasound as first-line imaging to reduce diagnostic delays.",
+        "pubDate": "2026-12-07",
+        "author": "Doximity Op-Med"
+      },
+      {
+        "title": "Review examines pain mechanisms and offers a framework for personalized treatment of endometriosis",
+        "link": "https://healthmedicinet.com/pain-mechanisms-framework-personalized-treatment/",
+        "description": "Review proposes neuroimmune-endocrine-fibrosis framework explaining why endometriosis pain can persist independently of lesion size or after treatment.",
+        "pubDate": "2026-12-22",
+        "author": "Healthmedicinet"
+      },
+      {
+        "title": "WSU team develops potential treatment for endometriosis",
+        "link": "https://news.wsu.edu/press-release/2026/09/21/wsu-team-develops-potential-treatment-for-endometriosis/",
+        "description": "Washington State University researchers engineered a dendrimer-delivered niclosamide that reduced lesions and pain after a single dose in mouse models.",
+        "pubDate": "2026-09-21",
+        "author": "Washington State University"
+      }
+    ],
+    "womens": [
+      {
+        "title": "‘I waited 13 years for a diagnosis’: Endometriosis drives 10,000 women to A&E in nine months",
+        "link": "https://inews.co.uk/news/endometriosis-waiting-list-pain-5003655",
+        "description": "NHS data shows endometriosis led over 10,000 women to A&E in nine months amid rising gynaecology waiting lists and long diagnostic delays.",
+        "pubDate": "2026-12-27",
+        "author": "The i Paper"
+      },
+      {
+        "title": "Endometriosis bills aim to give patients relief",
+        "link": "https://spectrumlocalnews.com/tx/austin/news/2026/12/21/endometriosis-bills-aim-to-give-patients-relief",
+        "description": "Texas lawmakers have pre-filed bills for the 2027 session aiming to improve education, create a task force, and expand awareness of endometriosis affecting over 600,000 women in the state.",
+        "pubDate": "2026-12-21",
+        "author": "Spectrum News"
+      },
+      {
+        "title": "Endometriosis study reveals 27 new genetic risk factors",
+        "link": "https://www.madeformums.com/news/health-news/endometriosis-genetic-risk-study/",
+        "description": "Accessible summary of the large Nature Genetics study identifying new genetic links to endometriosis risk, symptoms, and overlaps with anxiety and other conditions.",
+        "pubDate": "2026-12-27",
+        "author": "MadeForMums"
+      },
+      {
+        "title": "A Year of Progress in Science, Diagnosis, and Access to Care for Endometriosis",
+        "link": "https://swhr.org/a-year-of-progress-in-science-diagnosis-and-access-to-care-for-endometriosis/",
+        "description": "Highlights policy and clinical shifts improving access, including ACOG guidance that treatment need not wait for surgical confirmation.",
+        "pubDate": "2026-12-02",
+        "author": "Society for Women's Health Research"
+      },
+      {
+        "title": "North Yorkshire woman says endometriosis has cost her key moments",
+        "link": "https://www.bbc.co.uk/news/articles/ckjwjeq8nzngo",
+        "description": "Emily Keal describes how severe endometriosis forced her to miss weddings and seek private surgery abroad after long NHS waits.",
+        "pubDate": "2026-12-30",
+        "author": "BBC News"
+      },
+      {
+        "title": "How does endometriosis affect fertility?",
+        "link": "https://medicalxpress.com/news/2026-12-endometriosis-affect-fertility.html",
+        "description": "Explains mechanisms by which endometriosis can impair fertility via inflammation, adhesions, and effects on egg quality, while noting many conceive without intervention.",
+        "pubDate": "2026-12-17",
+        "author": "Medical Xpress"
+      },
+      {
+        "title": "Is Egg Freezing Worthwhile for All Women With Endometriosis?",
+        "link": "https://www.medscape.com/viewarticle/egg-freezing-worthwhile-all-women-endometriosis-2026a10011p5",
+        "description": "Discussion of when oocyte cryopreservation may or may not be beneficial for women with endometriosis based on age, ovarian reserve, and plans.",
+        "pubDate": "2026-10-08",
+        "author": "Medscape"
+      },
+      {
+        "title": "Endometriosis and Premature Ovarian Insufficiency",
+        "link": "https://www.endonews.com/incidence-and-factors-associated-with-premature-ovarian-insufficiency-a-population-based-cohort-study-macintyre-jn-pudwell-j-shellenberger-j-velez-mp-hum-reprod-2026-sep-1-41-9-1612-1621-nbsp",
+        "description": "Large Canadian cohort study finds endometriosis strongly associated with higher incidence of premature ovarian insufficiency.",
+        "pubDate": "2026-11-13",
+        "author": "EndoNews"
+      }
+    ],
+    "fertility": [
+      {
+        "title": "How does endometriosis affect fertility?",
+        "link": "https://medicalxpress.com/news/2026-12-endometriosis-affect-fertility.html",
+        "description": "Overview of how pelvic inflammation, tubal scarring, and potential impacts on egg quality and reserve can reduce fertility in endometriosis.",
+        "pubDate": "2026-12-17",
+        "author": "Medical Xpress"
+      },
+      {
+        "title": "Endometriosis Markers Rose After Dynamic Ultrasound at Fertility Center",
+        "link": "https://www.ajmc.com/view/endometriosis-markers-rose-after-dynamic-ultrasound-at-fertility-center",
+        "description": "Implementing dynamic ultrasound techniques increased detection of endometriosis soft markers at a Canadian fertility center from 6.6% to 10.3%.",
+        "pubDate": "2026-12-22",
+        "author": "AJMC"
+      },
+      {
+        "title": "Endometriosis Treatment: Why Medication May Protect Ovarian Reserve and Future Fertility Even With a 5-cm Ovarian Cyst",
+        "link": "https://health.chosun.com/english/site/data/html_dir/2026/12/28/2026122800525.html",
+        "description": "Specialist discusses preferring medical management to preserve ovarian function in younger patients with endometriomas before considering surgery.",
+        "pubDate": "2026-12-28",
+        "author": "Health Chosun"
+      },
+      {
+        "title": "Female Infertility and Endometriosis Share Genetic Liability with Miscarriage and Preterm Birth",
+        "link": "https://www.mdpi.com/2073-4425/18/1/10",
+        "description": "Genome-wide analysis shows shared genetic correlations between endometriosis, infertility, miscarriage, and preterm birth independent of BMI.",
+        "pubDate": "2026-12-23",
+        "author": "MDPI Genes"
+      },
+      {
+        "title": "Is Egg Freezing Worthwhile for All Women With Endometriosis?",
+        "link": "https://www.medscape.com/viewarticle/egg-freezing-worthwhile-all-women-endometriosis-2026a10011p5",
+        "description": "Expert guidance on selective use of egg freezing for women with endometriosis, emphasizing counseling on expected yields and costs.",
+        "pubDate": "2026-10-08",
+        "author": "Medscape"
+      },
+      {
+        "title": "Endometriosis and Premature Ovarian Insufficiency",
+        "link": "https://www.endonews.com/incidence-and-factors-associated-with-premature-ovarian-insufficiency-a-population-based-cohort-study-macintyre-jn-pudwell-j-shellenberger-j-velez-mp-hum-reprod-2026-sep-1-41-9-1612-1621-nbsp",
+        "description": "Population study links endometriosis to elevated rates of premature ovarian insufficiency, underscoring need for fertility counseling.",
+        "pubDate": "2026-11-13",
+        "author": "EndoNews"
+      },
+      {
+        "title": "Rare Ovary-sparing Surgery Helps Woman With Endometriosis Conceive Naturally",
+        "link": "https://www.bwhealthcareworld.com/article/rare-ovary-sparing-surgery-helps-woman-with-endometriosis-conceive-naturally-600993",
+        "description": "Specialized laparoscopic cystectomy preserved ovarian tissue in a patient with large bilateral endometriomas, enabling natural conception and term delivery.",
+        "pubDate": "2026-12-30",
+        "author": "BW Healthcare World"
+      },
+      {
+        "title": "Scientists Testing 16 Ovarian Samples Found Endometriosis Triggers DNA Breaks, but Melatonin Preserves Eggs",
+        "link": "https://www.bioscience.com.pk/en/subject/urban-studies/scientists-testing-16-ovarian-samples-found-endometriosis-triggers-dna-breaks-but-melatonin-preserves-eggs",
+        "description": "Study of human ovarian tissue and mouse models shows endometriosis causes DNA damage and follicle loss; melatonin protected the reserve without reducing lesions.",
+        "pubDate": "2026-12-23",
+        "author": "BioScience"
+      }
+    ],
+    "medical": [
+      {
+        "title": "Global genetic study reveals endometriosis pathways",
+        "link": "https://www.pennmedicine.org/news/global-genetic-study-reveals-endometriosis-pathways",
+        "description": "Nature Genetics paper from multi-biobank analysis maps 58 risk loci and 314 candidate genes, expanding understanding of disease biology across ancestries.",
+        "pubDate": "2026-11-24",
+        "author": "Penn Medicine"
+      },
+      {
+        "title": "New Target Emerges for Non-Hormonal Endometriosis Treatment",
+        "link": "https://www.technologynetworks.com/drug-discovery/news/non-hormonal-endometriosis-treatment-target-identified-in-new-study-418762",
+        "description": "Single-cell analysis identifies TREM2+ macrophages as drivers of immune dysfunction in endometriosis; antibody blockade reduced lesions in mice.",
+        "pubDate": "2026-12-02",
+        "author": "Technology Networks"
+      },
+      {
+        "title": "The ‘missed disease’ that affects 190 million: endometriosis drug shows early promise",
+        "link": "https://www.nature.com/articles/d41586-026-03042-x",
+        "description": "Nature highlights preclinical success of folic-acid-targeted niclosamide nanotherapy against macrophage-driven lesions.",
+        "pubDate": "2026-10-01",
+        "author": "Nature"
+      },
+      {
+        "title": "Review examines pain mechanisms and offers a framework for personalized treatment of endometriosis",
+        "link": "https://healthmedicinet.com/pain-mechanisms-framework-personalized-treatment/",
+        "description": "Endocrine Reviews-style analysis integrates hormone, immune, and neural mechanisms to explain persistent pelvic pain in endometriosis.",
+        "pubDate": "2026-12-22",
+        "author": "Healthmedicinet"
+      },
+      {
+        "title": "WSU team develops potential treatment for endometriosis",
+        "link": "https://news.wsu.edu/press-release/2026/09/21/wsu-team-develops-potential-treatment-for-endometriosis/",
+        "description": "Published in Advanced Healthcare Materials: single-dose targeted nanotherapy reduced lesion size, number, and pain sensitivity in mice.",
+        "pubDate": "2026-09-21",
+        "author": "Washington State University"
+      },
+      {
+        "title": "Endometriosis clinical trials in 2026: what's being tested, and where",
+        "link": "https://trialsforher.com/news/endometriosis-trials-2026/",
+        "description": "Snapshot of 172 recruiting studies, including GnRH antagonists (relugolix, linzagolix), HMI-115 prolactin blocker, and other agents.",
+        "pubDate": "2026-10-22",
+        "author": "TrialsForHer"
+      },
+      {
+        "title": "Large Genomic Study Identifies Key Endometriosis Pathways",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43231564/",
+        "description": "JAMA summary of the multi-ancestry GWAS implicating immune, inflammatory, and estrogen-related pathways in endometriosis.",
+        "pubDate": "2026-12-23",
+        "author": "JAMA / PubMed"
+      },
+      {
+        "title": "A New Endometriosis Research Initiative Dedicated to Genomics",
+        "link": "https://www.endofound.org/a-new-endometriosis-research-initiative-dedicated-to-genomics",
+        "description": "Our Daughters Foundation partners with EndoFound and Cold Spring Harbor to fund genomics research on inherited risk and mechanisms.",
+        "pubDate": "2026-09-22",
+        "author": "Endometriosis Foundation of America"
+      }
+    ],
+    "heartwarming": [
+      {
+        "title": "Dublin woman celebrated Christmas pain-free for first time in decades, after endometriosis surgery abroad",
+        "link": "https://www.independent.ie/irish-news/dublin-woman-celebrated-christmas-pain-free-for-first-time-in-decades-after-endometriosis-surgery-abroad/a/166674220.html",
+        "description": "Anne-Marie Jones, 28, reports her first pain-free Christmas since childhood after specialist excision surgery in Spain that freed adhesions and restored hope for fertility.",
+        "pubDate": "2026-12-29",
+        "author": "Irish Independent"
+      },
+      {
+        "title": "North Yorkshire woman says endometriosis has cost her key moments",
+        "link": "https://www.bbc.co.uk/news/articles/ckjwjeq8nzngo",
+        "description": "After more than a decade of severe pain and NHS delays, Emily Keal traveled to India for surgery and is recovering while reflecting on missed life events.",
+        "pubDate": "2026-12-30",
+        "author": "BBC News"
+      },
+      {
+        "title": "Caitlin Hahn Was Finally Diagnosed with Severe Endometriosis After Being “Bullied” into an Appointment",
+        "link": "https://www.endofound.org/caitlin-hahn-stage-3-4-endometriosis-story",
+        "description": "Nurse Caitlin Hahn’s colleagues urged her to seek care; excision surgery revealed extensive stage III-IV disease and brought major symptom relief.",
+        "pubDate": "2026-10-09",
+        "author": "Endometriosis Foundation of America"
+      },
+      {
+        "title": "Mom Who’s Fought Endometriosis Since Age 14 Leads Family’s $130,000 Giving Effort for EndoFound",
+        "link": "https://www.endofound.org/sam-kiesman-endometriosis-130000-giving-effort",
+        "description": "After successful excision and hysterectomy, Sam Kiesman and her family committed major gifts to education and research to help change the story for others.",
+        "pubDate": "2026-11-24",
+        "author": "Endometriosis Foundation of America"
+      },
+      {
+        "title": "Years of Dismissed Pain, One Life-Changing Diagnosis",
+        "link": "https://www.nychealthandhospitals.org/pressrelease/years-of-dismissed-pain-one-life-changing-diagnosis/",
+        "description": "After 15 years of unexplained pain, Jennifer Grant found relief at NYC Health + Hospitals through complex excision of a large endometrioma.",
+        "pubDate": "2026-09-08",
+        "author": "NYC Health + Hospitals"
+      },
+      {
+        "title": "Kara Tersigni Finds Relief After Stage IV Endometriosis Surgery",
+        "link": "https://www.endofound.org/kara-tersigni-stage-iv-endometriosis-surgery-story",
+        "description": "Following specialist excision for extensive bowel and pelvic disease plus adenomyosis, Kara reports living without the pain that once controlled her life.",
+        "pubDate": "2026-08-07",
+        "author": "Endometriosis Foundation of America"
+      },
+      {
+        "title": "After 20 Years Of Pain, Zoë Armstrong Finally Received An Endometriosis Diagnosis",
+        "link": "https://www.endofound.org/with-no-answers-for-my-pain-for-nearly-two-decades-im-finally-finding-my-way-forward",
+        "description": "Zoë Armstrong shares her journey from decades of dismissed symptoms to excision surgery and ongoing advocacy while managing comorbidities.",
+        "pubDate": "2026-06-25",
+        "author": "Endometriosis Foundation of America"
+      },
+      {
+        "title": "After Five Miscarriages in Three Years Due to Endometriosis, I Persisted and Had Excision Surgery—and Two Miracle Babies",
+        "link": "https://www.endofound.org/after-five-miscarriages-in-three-years-due-to-endometriosis-i-persisted-and-had-excision-surgeryand-",
+        "description": "Bryn Jones describes how stage IV excision after years of unexplained miscarriages led to natural conception and two healthy children.",
+        "pubDate": "2026-05-15",
+        "author": "Endometriosis Foundation of America"
+      }
+    ]
+  }
+}
